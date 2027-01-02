@@ -7,7 +7,7 @@ require (
 	github.com/spf13/cobra v0.0.0-20161229075922-1dd5ff2e11b6
 	github.com/spf13/viper v0.0.0-20161213093849-5ed0fc31f7f4
 	github.com/stretchr/testify v1.1.4
-	gopkg.in/yaml.v2 v2.0.0-20160928153709-a5b47d31c556
+	gopkg.in/yaml.v2 v2.2.8
 )
 
 require (
